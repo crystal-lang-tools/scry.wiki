@@ -1,0 +1,11 @@
+Scry should be compatible across all these LSP clients, although Crystal isn't compatible with Windows yet, see [#5430](https://github.com/crystal-lang/crystal/issues/5430)
+
+- [Atom](https://github.com/crystal-lang-tools/atom-ide-crystal)
+- [VSCode](https://github.com/crystal-lang-tools/vscode-crystal-lang/wiki/Settings#server)
+- [Vim](https://github.com/natebosch/vim-lsc)
+- [NeoVim](https://github.com/autozimu/LanguageClient-neovim)
+- [Sublime Text](https://github.com/tomv564/LSP)
+- [Eclipse](https://git.eclipse.org/c/lsp4e/lsp4e.git/)
+- [Emacs](https://github.com/emacs-lsp/lsp-mode)
+- [Intellij Idea](https://github.com/gtache/intellij-lsp) 
+- [Visual Studio](https://marketplace.visualstudio.com/items?itemName=vsext.LanguageServerClientPreview) 
